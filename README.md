@@ -1,7 +1,8 @@
 # Homebrew tap for eMule Qt
 
 ```sh
-brew install --cask moddermule/tap/emuleqt
+brew tap moddermule/tap
+brew install --cask emuleqt
 ```
 
 Installs `eMule Qt.app` (shown in Finder as eMule Qt, bundle `emuleqt.app`) into
