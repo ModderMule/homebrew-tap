@@ -1,9 +1,9 @@
 cask "emuleqt" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.8.27"
-  sha256 arm:   "d1cfb9e3069e52be06627579bd300de0f34925da6159727749ad13e2cd811c00",
-         intel: "94beffd5bd7b04a1455d43ea964c083adc06243abd4853f82d030381416ff94c"
+  version "0.8.28"
+  sha256 arm:   "afb6825c6e1448082553112c342860496d89aef560dd853ed8857af5c81e4e85",
+         intel: "bddd6a681330afad8c1e2786f65a3c8dc56429f647be14345d5a806de7fe0231"
 
   url "https://github.com/ModderMule/emule-qt/releases/download/v#{version}/eMuleQt-v#{version}-macOS-#{arch}.dmg",
       verified: "github.com/ModderMule/emule-qt/"
